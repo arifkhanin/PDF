@@ -1,0 +1,8 @@
+# Ignore Python runtime cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+howtorun.txt
+# Ignore temporary export list files
+exclude_list.txt
